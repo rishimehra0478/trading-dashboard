@@ -8,6 +8,8 @@ from typing import Optional
 
 from .dydx_ws import forward_candles_ws, resolution_from_str
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Octobot dYdX Candles")
 
 app.mount("/static", StaticFiles(directory="app/static"), name="static")
